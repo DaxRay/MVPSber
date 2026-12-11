@@ -1,0 +1,11 @@
+FROM python:3.11-slim
+WORKDIR /lab
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
+COPY requirements-research.txt .
+RUN pip install --no-cache-dir -r requirements-research.txt
+COPY banklab /lab/banklab
+COPY scripts /lab/scripts
+COPY research-lock.json /lab/research-lock.json
+COPY upstream /lab/upstream
+ENTRYPOINT ["python", "scripts/research_export.py"]
+CMD ["--run", "latest", "--vm-url", "http://victoria-metrics:8428"]

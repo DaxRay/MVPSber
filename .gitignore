@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+data/runtime/
+data/runs/
+data/*validation/
+artifacts/
+.env
+.env.*
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.log

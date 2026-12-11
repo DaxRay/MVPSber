@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bank / Incident Lab</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<aside><a class="brand" href="/">B<span>↗</span></a><span class="nav active">◉</span><span class="nav">▥</span><span class="nav">⌘</span><span class="side-label">INCIDENT LAB</span><span class="version">MVP<br>01</span></aside>
+<main>
+<header><div class="breadcrumb">Лаборатория / <b>Банковский сервис</b></div><div class="connection"><i id="connection-dot"></i><span id="connection">Подключение…</span></div></header>
+<section class="heading"><div><div class="eyebrow">CONTROLLED FAILURE EXPERIMENTS</div><h1>Проверяем сбои.<br><span>Сохраняем данные.</span></h1><p>Цепочки банковских операций, метрики и автоматическое восстановление.</p></div><div class="research-badge"><span class="shield">✓</span><div><b id="research-state">Проверка исследования</b><small id="research-sha">Проверяем исходные файлы…</small></div></div></section>
+<section class="stats">
+<article><label>Пройдено цепочек</label><strong id="completed">0 <em>/ 3 000</em></strong><div class="mini-bar"><span id="mini-progress"></span></div></article>
+<article><label>Штатное выполнение</label><strong id="healthy">0</strong><small>Без обнаруженных ошибок</small></article>
+<article><label>Деградации</label><strong id="degraded">0</strong><small>Ошибки, очередь или задержки</small></article>
+<article><label>Сбои / перезапуски</label><strong class="amber" id="crashes">0 <em>/ 0</em></strong><small id="unexpected">Непредвиденных: 0</small></article>
+</section>
+<section class="workspace">
+<article class="panel campaign-panel"><div class="panel-title"><h2>Эксперимент</h2><span class="pill" id="status">Готов к запуску</span></div>
+<div class="config"><label>Количество цепочек<input id="count" type="number" min="1" max="10000" value="3000"></label><label>Случайное зерно<input id="seed" type="number" value="20261211"></label><label>Режим<select id="mode"><option value="fast">Быстрая проверка</option><option value="research">Сбор временных рядов</option></select></label></div>
+<p class="hint" id="mode-hint">Быстрый режим проверяет исполнение и восстановление. Для анализа предвестников сбоев выбери сбор временных рядов.</p>
+<div class="actions"><button class="primary" id="start">▶ Запустить эксперимент</button><button id="pause" disabled>Пауза</button><button id="stop" disabled>Остановить</button></div><div id="error" role="alert" hidden></div>
+<div class="progress-caption"><span id="current-chain">Ожидаем запуск</span><span id="percent">0%</span></div><div class="progress"><span id="progress"></span></div><div class="step-line"><span id="profile">Все средства в сервисе — тестовые</span><span id="step"></span></div>
+</article>
+<article class="panel current-panel"><div class="panel-title"><h2>Сервис сейчас</h2><span class="live" id="bank-up">● Проверка</span></div><dl><div><dt>Запросов / сек</dt><dd id="rps">—</dd></div><div><dt>Средняя обработка</dt><dd id="latency">—</dd></div><div><dt>Очередь отчётов</dt><dd id="queue">—</dd></div><div><dt>Память процесса</dt><dd id="memory">—</dd></div></dl><div class="audit" id="audit">Баланс и журнал проверяются после эксперимента.</div></article>
+</section>
+<section class="charts"><article class="panel"><div class="panel-title"><h2>Поток запросов</h2><small>запросов / сек</small></div><canvas id="traffic-chart" aria-label="График количества запросов в секунду"></canvas><div class="chart-foot"><span>Последние наблюдения</span><span class="legend teal">● HTTP</span></div></article><article class="panel"><div class="panel-title"><h2>Нагрузка и ошибки</h2><small>очередь / % ошибок</small></div><canvas id="pressure-chart" aria-label="График очереди и доли ошибок"></canvas><div class="chart-foot"><span>Пропуски не заполняются</span><span class="legend">● Очередь <b>● Ошибки, %</b></span></div></article></section>
+<section class="panel results"><div class="panel-title"><h2>Последние цепочки</h2><small id="run-id">Эксперимент ещё не запускался</small></div><div class="table-scroll"><table><thead><tr><th>Цепочка</th><th>Сценарий</th><th>Результат</th><th>Запросы</th><th>5xx</th><th>Время</th></tr></thead><tbody id="results-body"><tr><td colspan="6" class="empty">Запусти эксперимент — здесь появится история операций.</td></tr></tbody></table></div></section>
+<footer><div><b>Данные для исследования</b><p>Исходный сборщик сохранён. Наличие модели и её точность этот стенд не предполагает.</p></div><div class="downloads"><a href="/downloads/metrics.csv">Метрики CSV ↗</a><a href="/downloads/future-crash-labels.csv">Метки сбоев ↗</a><a href="/downloads/summary.json">Итоги JSON ↗</a><a href="/downloads/chains.jsonl">Цепочки ↗</a></div></footer>
+</main></body></html>

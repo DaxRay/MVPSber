@@ -1,0 +1,214 @@
+{
+  "created_utc": "2026-12-11T11:20:57.190+00:00",
+  "research": {
+    "ok": true,
+    "commit": "95ae985faacab6c2909aabe514d52d4bfbc646c6",
+    "files": 42,
+    "changed": [],
+    "extra": []
+  },
+  "integration": {
+    "full-validation": {
+      "ok": true,
+      "count": 3000,
+      "actual_process_exits": 600,
+      "restarts": 600,
+      "ledger_audit": {
+        "ok": true,
+        "total_cents": 1000000000000,
+        "expected_total_cents": 1000000000000,
+        "minimum_balance_cents": 1309978,
+        "transactions": 9151,
+        "posting_mismatches": [],
+        "sqlite_check": "ok"
+      },
+      "idempotency_survived_restart": true,
+      "research": {
+        "ok": true,
+        "commit": "95ae985faacab6c2909aabe514d52d4bfbc646c6",
+        "files": 42,
+        "changed": [],
+        "extra": []
+      },
+      "run_dir": "data\\full-validation\\runs\\20261211-105824-814100",
+      "docker_tested": false,
+      "data_quality": {
+        "samples": 6033,
+        "offline_fill": false,
+        "label": "current injection flag, not a future incident",
+        "up_samples": 5397,
+        "down_samples": 636,
+        "rate_missing_samples": 1236,
+        "prediction_model_present_in_upstream": false,
+        "original_collector_executed": false,
+        "observed_process_crash_events": 600,
+        "future_label_counts": {
+          "positive": 5396,
+          "negative": 1,
+          "censored": 636
+        },
+        "has_both_future_label_classes": true,
+        "future_labels": "Separate 10-second labels from actual process crash events; tail/down samples censored",
+        "note": "Research export is a separate explicit command. No prediction accuracy is claimed."
+      }
+    },
+    "research-validation": {
+      "ok": true,
+      "count": 20,
+      "actual_process_exits": 4,
+      "restarts": 4,
+      "ledger_audit": {
+        "ok": true,
+        "total_cents": 1000000000000,
+        "expected_total_cents": 1000000000000,
+        "minimum_balance_cents": 17617,
+        "transactions": 62,
+        "posting_mismatches": [],
+        "sqlite_check": "ok"
+      },
+      "idempotency_survived_restart": true,
+      "research": {
+        "ok": true,
+        "commit": "95ae985faacab6c2909aabe514d52d4bfbc646c6",
+        "files": 42,
+        "changed": [],
+        "extra": []
+      },
+      "run_dir": "data\\research-validation\\runs\\20261211-111023-010900",
+      "docker_tested": false,
+      "data_quality": {
+        "samples": 225,
+        "offline_fill": false,
+        "label": "current injection flag, not a future incident",
+        "up_samples": 225,
+        "down_samples": 0,
+        "rate_missing_samples": 4,
+        "prediction_model_present_in_upstream": false,
+        "original_collector_executed": true,
+        "observed_process_crash_events": 4,
+        "future_label_counts": {
+          "positive": 40,
+          "negative": 185,
+          "censored": 0
+        },
+        "has_both_future_label_classes": true,
+        "future_labels": "Separate 10-second labels from actual process crash events; tail/down samples censored",
+        "note": "Research export is a separate explicit command. No prediction accuracy is claimed."
+      }
+    },
+    "final-validation": {
+      "ok": true,
+      "count": 40,
+      "actual_process_exits": 8,
+      "restarts": 8,
+      "ledger_audit": {
+        "ok": true,
+        "total_cents": 1000000000000,
+        "expected_total_cents": 1000000000000,
+        "minimum_balance_cents": 31472,
+        "transactions": 123,
+        "posting_mismatches": [],
+        "sqlite_check": "ok"
+      },
+      "idempotency_survived_restart": true,
+      "research": {
+        "ok": true,
+        "commit": "95ae985faacab6c2909aabe514d52d4bfbc646c6",
+        "files": 42,
+        "changed": [],
+        "extra": []
+      },
+      "run_dir": "data\\final-validation\\runs\\20261211-111824-978200",
+      "docker_tested": false,
+      "data_quality": {
+        "samples": 105,
+        "offline_fill": false,
+        "label": "current injection flag, not a future incident",
+        "up_samples": 98,
+        "down_samples": 7,
+        "rate_missing_samples": 16,
+        "prediction_model_present_in_upstream": false,
+        "original_collector_executed": false,
+        "observed_process_crash_events": 8,
+        "future_label_counts": {
+          "positive": 97,
+          "negative": 0,
+          "censored": 8
+        },
+        "has_both_future_label_classes": false,
+        "future_labels": "Separate 10-second labels from actual process crash events; tail/down samples censored",
+        "note": "Research export is a separate explicit command. No prediction accuracy is claimed."
+      }
+    }
+  },
+  "original_collector": {
+    "research": {
+      "ok": true,
+      "commit": "95ae985faacab6c2909aabe514d52d4bfbc646c6",
+      "files": 42,
+      "changed": [],
+      "extra": []
+    },
+    "source": "offline_telemetry_replay",
+    "original_function_executed": true,
+    "rows": 46,
+    "missing": {
+      "timestamp": 0,
+      "queue_depth": 0,
+      "rps": 0,
+      "processing_time": 0,
+      "cpu_usage": 0,
+      "is_anomaly": 0
+    },
+    "collector_success": true,
+    "semantics": "is_anomaly is the current fault flag; nearest/interpolation unchanged",
+    "limitations": [
+      "No predictive model exists in upstream",
+      "Offline replay is not a substitute for testing the Docker/TSDB stack"
+    ]
+  },
+  "research_contracts": {
+    "checks_passed": true,
+    "research": {
+      "ok": true,
+      "commit": "95ae985faacab6c2909aabe514d52d4bfbc646c6",
+      "files": 42,
+      "changed": [],
+      "extra": []
+    },
+    "confirmed": {
+      "errors_entrypoint": "\"ChaosState\" object has no field \"errors_anomaly\"",
+      "future_alignment": {
+        "feature_timestamp": 0,
+        "first_observation_timestamp": 10,
+        "queue_depth_at_zero": 100.0
+      },
+      "current_injection_label": true,
+      "no_5xx_ratio_query": true
+    },
+    "method": "Original entrypoint body isolated with HTTP/task stubs; original collector called with sparse API responses",
+    "predictive_model_evaluated": false
+  },
+  "ui": {
+    "tested": true,
+    "browser": "Microsoft Edge, headless",
+    "start_campaign_from_ui": true,
+    "completed": 40,
+    "crashes": 8,
+    "restarts": 8,
+    "js_errors": [],
+    "mobile_horizontal_overflow": false,
+    "desktop_screenshot": "dashboard-finished.png",
+    "mobile_screenshot": "dashboard-mobile.png"
+  },
+  "deployment": {
+    "docker_binary_available": false,
+    "docker_stack_tested": false,
+    "restart_verified_with": "local subprocess supervisor",
+    "reason": "These integration checks use the local supervisor, not Docker"
+  },
+  "model_prediction_quality": {
+    "evaluated": false,
+    "reason": "Upstream contains no trained predictive model"
+  }
+}

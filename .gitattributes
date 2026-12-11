@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+# Preserve the pinned research snapshot byte for byte, regardless of Git settings.
+upstream/** -text
+*.png -text

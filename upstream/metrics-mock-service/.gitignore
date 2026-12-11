@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+.venv/
+env/
+venv/
+*.mp4
+.idea/
+
+# Kubernetes Secrets (never commit real credentials to Git)
+*-secret.yaml
+*secret.yaml
+!*-secret.example.yaml
+
+# Local development / scratch sandbox (never committed to Git)
+dev/
+tmp/
+
